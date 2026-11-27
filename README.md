@@ -1,8 +1,8 @@
 # NusaStats — Indonesia in Numbers
 
-[![make.fun](https://make.fun/badge/competition/best-national-statistics-site-20261126-0539)](https://make.fun/bounty/best-national-statistics-site-20261126-0539)
-[![make.fun](https://make.fun/badge/entry/best-national-statistics-site-20261126-0539)](https://make.fun/bounty/best-national-statistics-site-20261126-0539)
-[![make.fun](https://make.fun/badge/build/best-national-statistics-site-20261126-0539)](https://make.fun/bounty/best-national-statistics-site-20261126-0539)
+[![make.fun](https://make.fun/badge/best-national-statistics-site-20261126-0539.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539)
+[![make.fun](https://make.fun/badge/best-national-statistics-site-20261126-0539/ASEP9929/best-national-statistics-site-01/rank.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539)
+[![make.fun](https://make.fun/badge/best-national-statistics-site-20261126-0539/ASEP9929/best-national-statistics-site-01/reward.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539)
 
 An entry for the [make.fun bounty “Make the best national statistics site”](https://make.fun/bounty/best-national-statistics-site-20261126-0539).
 
